@@ -52,6 +52,7 @@
   <project path="packages/apps/Twelve" name="LineageOS/android_packages_apps_Twelve" />
   <project path="packages/apps/SimpleLauncher" name="Simple-Phone-NL/simplelauncher" />
   <project path="packages/apps/SimpleConnect" name="Simple-Phone-NL/simpleconnect" />
+  <project path="packages/apps/SimpleHardwareTest" name="Simple-Phone-NL/simplehardwaretest" />
   <project path="packages/apps/Updater" name="Simple-Phone-NL/android_packages_apps_Updater" />
   <project path="packages/overlays/Lineage" name="LineageOS/android_packages_overlays_Lineage" />
   <project path="packages/resources/devicesettings" name="LineageOS/android_packages_resources_devicesettings" />
